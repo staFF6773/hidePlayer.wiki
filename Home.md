@@ -40,4 +40,5 @@ To ensure proper functionality of the plugin on your server, the following is re
 **What's next?** Check out the wiki pages for configuration and commands:
 * [Commands and Permissions](Commands-and-Permissions)
 * [Configuration](Configuration)
+* [Admin Panel GUI](Admin-Panel)
 * [Placeholders](Placeholders)
